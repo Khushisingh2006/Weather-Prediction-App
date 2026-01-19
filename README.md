@@ -8,4 +8,4 @@
  • Integrated robust error handling and asynchronous data fetching mechanisms to ensure reliable performance
  and seamless user experience across devices.
  <br>
- Author - Khushi Katiyar
+ Author - Khushi Singh
